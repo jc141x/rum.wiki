@@ -20,5 +20,3 @@ Example game library:
 In this case `~/Games/rum` would be the path to add to library paths in the settings.
 
 Note that both symlinked directories and symlinked files are supported.
-
-if you have a johncena141 game, you can move the `.tar.zst` file to your library and run 
