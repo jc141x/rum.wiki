@@ -8,28 +8,13 @@ Example game library:
 
 ```
 /home/<user>/Games/rum
-├─+ Antichamber
-│   ├─+ game
-│   ├── start.sh
-│   └── update-runtime.sh
-├──+Bioshock
-│   ├─+ game
-│   └── start.sh
-├─+ Death.Stranding
-│   └── start.sh -> /home/daan/Games/death-stranding/Death.Stranding/start.sh
-├── Factorio -> /home/daan/Games/factorio
 ├─+ GRIP
-│   ├─+ game
-│   └── start.sh
+│   ├─+ files
+│   └── start.w.sh
 ├─+ RimWorld
-│   ├─+ game
+│   ├─+ files
 │   ├── gameinfo
-│   ├── start.sh
-│   └── update-runtime.sh
-└──+ subnautica
-    ├──+ game
-    ├── start.sh
-    └── winetricks
+│   ├── start.n.sh
 ```
 
 In this case `~/Games/rum` would be the path to add to library paths in the settings.
@@ -37,7 +22,3 @@ In this case `~/Games/rum` would be the path to add to library paths in the sett
 Note that both symlinked directories and symlinked files are supported.
 
 if you have a johncena141 game, you can move the `.tar.zst` file to your library and run 
-
-```sh
-tar -xvf <file>
-```
